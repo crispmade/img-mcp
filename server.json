@@ -1,0 +1,45 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.crispmade/img",
+  "title": "CrispMade Img",
+  "description": "Sub-100ms dynamic Open Graph cards, KPI digests, and edge-cached Signed URLs via CrispMade Img API.",
+  "websiteUrl": "https://img.crispmade.com",
+  "repository": {
+    "url": "https://github.com/crispmade/img-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@crispmade/img-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CRISPMADE_API_KEY",
+          "description": "CrispMade Img API key (cm_live_...) for render_image and get_account.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "CRISPMADE_PUBLIC_ID",
+          "description": "CrispMade Img public key ID (pub_...) for build_signed_url.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": false
+        },
+        {
+          "name": "CRISPMADE_SIGNING_SECRET",
+          "description": "CrispMade Img HMAC signing secret (cms_...) for build_signed_url.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "@crispmade/img-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.crispmade/img",
+  "description": "Official zero-dependency MCP server for CrispMade Img — sub-100ms dynamic Open Graph cards, KPI digests, and edge-cached Signed URLs.",
+  "type": "module",
+  "main": "./src/server.js",
+  "exports": {
+    ".": "./src/server.js",
+    "./client": "./src/client.js"
+  },
+  "bin": {
+    "crispmade-img-mcp": "./bin/crispmade-img-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/crispmade-img-mcp.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "open-graph",
+    "og-image",
+    "image-api",
+    "signed-url",
+    "crispmade"
+  ],
+  "author": "CrispMade Studio <support@crispmade.com>",
+  "license": "MIT",
+  "homepage": "https://img.crispmade.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/crispmade/img-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/crispmade/img-mcp/issues",
+    "email": "support@crispmade.com"
+  }
+}
