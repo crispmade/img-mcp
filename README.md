@@ -71,7 +71,7 @@ claude mcp add crispmade-img \
 
 | Tool | Auth Required | Description |
 | --- | --- | --- |
-| `list_templates` | No | Fetch all 10 built-in templates (`og-dark`, `og-light`, `saas-kpi`, `promo-dark`, `quote-editorial`, `changelog`, `certificate`, `product-launch`, `github-repo`, `event-cover`) with fields and sample values. Supports optional `category` or `template_id` filtering. |
+| `list_templates` | No | Fetch all 13 built-in templates (`og-dark`, `og-light`, `saas-kpi`, `promo-dark`, `quote-editorial`, `changelog`, `certificate`, `product-launch`, `github-repo`, `event-cover`, `blog-author-og`, `product-card`, `testimonial-card`) with fields and sample values. Supports optional `category` or `template_id` filtering. |
 | `check_status` | No | Probe live operational status and latency via `GET /v1/status`. |
 | `build_signed_url` | `CRISPMADE_PUBLIC_ID` + `CRISPMADE_SIGNING_SECRET` | Locally sign an edge-cached `GET /v1/img/:template?...&sig=...` URL (0 credits locally). Optionally returns ready-to-paste Open Graph `<meta>` and `<img>` tags. |
 | `render_image` | `CRISPMADE_API_KEY` | Synchronously render a PNG or SVG from a built-in template or safe inline HTML/CSS (`POST /v1/render`). Supports `return_mode`: `"url"` (default immutable CDN URL), `"inline"` (returns image content directly to the client), or `"file"` (writes to local disk). Failed renders deduct 0 credits. |
